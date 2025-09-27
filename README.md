@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I'm Maxim.
+About me:
+Digital technology college student
+Learning Python, Git, C++, and JS
+I'm currently working on improving my Git and GitHub skills.
 
-<!--
-**Maxim-Zyuzkov/Maxim-Zyuzkov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My skills:
+- Python
+- Git
+Contact me
+Manager's tg: @Geniyetogomira69
+My tg: @Pashabelu
+maxzyuzkov@gmail.com
